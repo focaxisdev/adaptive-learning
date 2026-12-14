@@ -4,107 +4,75 @@
 
 ## 繁體中文
 
-借期、歸還地點、續借資格。答一題之後，哪兩項還沒有考到？
+**三條規則，考一題：已測 1/3，未測 2/3。** 這是使用虛構教材的獨立試玩，不必另外取得檔案，也不是完整學習流程。需要正式模考、補強或跨聊天交接時，請用[專案指令](../docs/PROJECT_INSTRUCTIONS.md)。
 
-**1. 讓新 Chat 讀到指令和教材。** 開啟[指令全文（v0.2.0）](https://raw.githubusercontent.com/focaxisdev/adaptive-learning/v0.2.0/docs/PROJECT_INSTRUCTIONS.md)。本機副本在[專案指令](../docs/PROJECT_INSTRUCTIONS.md)。在新 Chat 的同一則訊息附上該檔或貼入全文，再貼下面整段。如果 Chat 讀不到附件，就直接貼全文。在手機上可用程式碼區塊的複製按鈕，一次取得整段。
+**1. 複製整段貼到新 Chat。** 先拿到三項能力的藍圖，不會立刻出題。
 
 ```text
-請用繁體中文。我是第一次值班，要能依下列規則處理工具借還。
-使用模考馬拉松，在這個新 Chat 準備第 1 週期。沒有舊題或成績。
-以下三行是完整的虛構教材《社區工具借用站 v1》，沒有其他考試範圍。
+請用繁體中文。這是單次試玩，只依下列三行虛構教材，不用查外部資料：
 S1 借期：藍標工具可借 7 天，橘標工具可借 2 天。
 S2 歸還：電動工具交給櫃台，手動工具放進還物箱。
 S3 續借：沒有人候借時可續借一次；有人候借就不能續借。
 
-請先用 S1、S2、S3 作能力 ID，列出每項要做的判斷與來源行號。
-給藍圖一個版本，停下來等我核對並明確開考。
-全池三項都可選；每題只考一項，用原創單選情境題。
-一題有效作答就結算並回饋。答對得 1 分，答錯得 0 分。
-跳過、待答、無效題都不計入分母或涵蓋，只對可見題目避重。
+第一則回覆只列知識藍圖 v1：逐一列出 S1、S2、S3 的判斷與對應來源行，涵蓋為 0/3。停下來等我核對並明確說「開始試玩」，此前不出題。
+開考後，三項都可選，但只出一道考其中一項的原創情境單選題，確認資訊充分且只有一個正解。先別揭答，等我作答。
+收到一個有效答案就核分並結束：答對 1/1，答錯 0/1。另列第 1 題測的是哪個能力（已測 1/3），以及另外兩項是哪兩個（未測 2/3）。答錯仍算已測，不等於掌握；未答、跳過或無效題不計分也不增加涵蓋。資料不足或題目有歧義就標明，不硬算錯。
 ```
 
-**2. 核對藍圖，再開考。** 第一次回覆應有版本與三項能力，每項都能對回上面的一行。此時還沒有題目。資料有誤就請它更正。核對無誤後送出下一句。
+**2. 核對藍圖，再開考。** 確認有列出三項能力與來源，再送出：
 
 ```text
-我確認剛才展示的藍圖，請開始第 1 週期。
+我確認這份藍圖，開始試玩。
 ```
 
-**3. 自己答題，核對涵蓋。** 第一題出現時，已測仍是 **0/3**。依題面回覆你選的選項。若這是有效題，結算應把一項能力連到「第 1 週期，第 1 題」，另外兩項列為未測。例如這題只考借期，已測就是 S1，未測是 S2、S3。即使答錯，這項仍有作答紀錄，此時得分是 **0/1**。
-
-**想試換 Chat？** 在步驟 3 作答前，貼「請給我可貼到新 Chat 的同週期完整交接，保留待答題」。把產生的整段文字貼進另一個新 Chat。核對三行教材、藍圖與週期，確認待答題的題號、題幹和選項原樣保留，且未揭答，再回覆你的選項。若結算後想做補強，而交接標示缺少規則，再貼入[針對性補強](../docs/PROJECT_INSTRUCTIONS.md#針對性補強)區塊。
+**3. 回答並核對。** 如果第 1 題只考借期，不論答對或答錯，結算都應是 **已測：S1（1/3）；未測：S2、S3（2/3）**。得分另外列。若 AI 在你確認前就出題、提前揭答，或把未測項目算進涵蓋，請它回到正確步驟。
 
 ## English
 
-Loan periods, returns and renewals. After one question, which two decisions are still untested?
+**Three rules, one question: 1/3 tested, 2/3 untested.** This standalone demo uses fictional material. No extra file is needed. For full exams, targeted practice or handing off to another chat, use the [canonical project instructions](../docs/PROJECT_INSTRUCTIONS.md).
 
-**1. Give a fresh chat the instructions and the material.** Open the [full instructions (v0.2.0)](https://raw.githubusercontent.com/focaxisdev/adaptive-learning/v0.2.0/docs/PROJECT_INSTRUCTIONS.md) or the [local copy](../docs/PROJECT_INSTRUCTIONS.md). In one message, attach the file or paste its contents, then add the block below. If the chat cannot read the attachment, paste the full text. On mobile, the copy button on each code block copies the whole block.
-
-```text
-Reply in English. I'm new at the tool library and want to
-handle loans and returns using the rules below.
-Set up cycle 1 of the mock-exam marathon in this chat.
-There are no previous questions or scores.
-The complete fictional source is Community Tool Library v1:
-S1 Loan period: blue tags allow 7 days, orange tags 2 days.
-S2 Returns: power tools go to the counter, hand tools
-   to the return bin.
-S3 Renewal: if no one is waiting, a loan can be renewed
-   once. If anyone is waiting, it cannot be renewed.
-
-Use S1, S2 and S3 as skill IDs. For each, show the decision
-and the source line. Give the blueprint a version, then
-wait for me to review it and explicitly start the cycle.
-Keep all three skills eligible. Each original multiple-choice
-scenario should test just one skill and have one right answer.
-End the cycle and give feedback after one valid answer.
-Score 1 for correct, 0 for incorrect. Exclude skipped,
-pending and invalid questions from the denominator and
-coverage. Check for repeats against visible questions only.
-```
-
-**2. Check the blueprint and start the cycle.** The first reply should give a version and three skills, each traceable to a source line. It should pause before posing a question. Ask for a correction if needed. Once it matches, send this message.
+**1. Copy this entire block into a new chat.** The first reply shows the blueprint, not a question.
 
 ```text
-I confirm the blueprint you just showed me. Start cycle 1.
+Reply in English. This is a one-off demo. Do not look up anything else; these three fictional lines are the complete material:
+S1 Loan period: blue-tag tools may be borrowed for 7 days, orange-tag tools for 2 days.
+S2 Returns: take power tools to the counter and hand tools to the return bin.
+S3 Renewal: renew once if no one is waiting; if anyone is waiting, do not renew.
+
+First reply with blueprint v1 only. For S1, S2 and S3, state the decision and its source line. Coverage is 0/3. Stop for my review, and do not ask a question until I explicitly say “Start the demo.”
+Once I start, all three skills are eligible, but ask one original multiple-choice scenario about only one skill. Check that it has all necessary facts and one valid answer. Wait for my choice without revealing the answer.
+After one valid answer, end the demo and score it 1/1 for correct or 0/1 for incorrect. Separately report which skill question 1 tested (1/3) and list the other two as untested (2/3). A wrong answer still counts toward coverage, not mastery. Pending, skipped or invalid answers add neither score nor coverage. Flag missing facts or an ambiguous question rather than marking the student wrong.
 ```
 
-**3. Answer and check coverage.** With the first question pending, coverage is still **0/3**. Reply with your choice. Once the answer is graded as valid, the report should link one skill to cycle 1, question 1, and list the other two as untested. For example, if the question only tests the loan period, S1 is tested and S2 and S3 remain untested. A wrong answer scores **0/1** and still gives evidence that S1 was tested in this example.
+**2. Check the blueprint, then start.** Check the three skills against their source lines, then send:
 
-**Want to try a handoff?** Before answering in step 3, send “Give me a complete handoff for this cycle, including the pending question, that I can paste into a fresh chat.” Copy the whole handoff into a new chat. Check the three source rules, blueprint and cycle. The question number, wording and choices should match, with the answer still hidden. Then reply with your choice. If you later choose targeted practice and the handoff says its rules are missing, paste the [targeted practice section](../docs/PROJECT_INSTRUCTIONS.md#針對性補強).
+```text
+I confirm this blueprint. Start the demo.
+```
+
+**3. Answer and check the result.** If question 1 only tests the loan period, the report should say **Tested: S1 (1/3); Untested: S2 and S3 (2/3)**, even if your answer was wrong. The score is separate. If the chat asks a question too early, reveals the answer or counts an untested skill, ask it to return to the correct step.
 
 ## 日本語
 
-貸出期間、返却場所、延長の可否。1 問解いたあと、まだ出題されていないのはどの 2 項目でしょうか。
+**貸出ルールは3つ、問題は1問。出題済みは 1/3、未出題は 2/3。** 架空の教材を使う、単独で試せるデモです。別のファイルは不要です。本格的な模試や補習、別のチャットへの引き継ぎには、[プロジェクト指示の原本](../docs/PROJECT_INSTRUCTIONS.md)を使ってください。
 
-**1. 新しいチャットに指示書と教材を渡します。** [指示書の全文（v0.2.0）](https://raw.githubusercontent.com/focaxisdev/adaptive-learning/v0.2.0/docs/PROJECT_INSTRUCTIONS.md)または[ローカルのファイル](../docs/PROJECT_INSTRUCTIONS.md)を開きます。新しいチャットの最初のメッセージにファイルを添付するか全文を貼り付け、続けて以下の文章を貼り付けて送信します。チャットが添付を読めなければ、指示書の全文を貼り付けてください。スマートフォンでは、コードブロックのコピーボタンで全文をコピーできます。
+**1. 次のブロックを丸ごと新しいチャットに貼り付けます。** 最初の返答は出題範囲の一覧だけです。
 
 ```text
-日本語でお願いします。工具貸出所で初めて当番をします。
-以下の規則に沿って、貸出と返却の手続きができるようになりたいです。
-このチャットで模試マラソンの第 1 サイクルを準備してください。
-過去の問題や成績はありません。
-架空の教材『地域の工具貸出所 v1』の範囲は以下の 3 項目です。
-S1 貸出期間：青い札の工具は 7 日間、オレンジの札は 2 日間。
+日本語で回答してください。今回は一度きりのデモです。外部資料は調べず、次の3行の架空教材だけを使ってください。
+S1 貸出期間：青い札の工具は7日間、オレンジの札は2日間。
 S2 返却場所：電動工具はカウンターへ、手動工具は返却箱へ。
-S3 延長：予約待ちの人がいなければ 1 回だけ延長できます。
-   待っている人がいれば延長できません。
+S3 延長：予約待ちの人がいなければ1回だけ延長でき、待っている人がいれば延長できません。
 
-S1、S2、S3 を能力 ID にして、それぞれで判断することと
-根拠となる教材の行を示してください。設計図に版を付け、
-私が確認して開始を指示するまで待ってください。
-全 3 項目を出題候補に残し、1 問で扱う項目は 1 つとします。
-場面を示すオリジナルの単一選択問題にしてください。
-有効な回答 1 件で終了し、結果を返してください。
-正答は 1 点、誤答は 0 点。スキップ、未回答、無効の問題は
-分母と出題済みの項目に含めません。重複は見える履歴で確認します。
+最初の返答では出題範囲の一覧 v1 だけを示してください。S1、S2、S3 それぞれについて、判断する内容と根拠の行を示します。出題済みは 0/3 です。私が確認して「デモを開始」と明示するまでは問題を出さずに待ってください。
+開始後は3項目すべてを出題候補にしますが、実際には1項目だけを扱うオリジナルの場面設定付き選択問題を1問出します。判断に必要な情報がそろい、正解が1つだけであることを確認してください。正解は明かさず、回答を待ってください。
+有効な回答が1件あればデモを終了し、正答は 1/1、誤答は 0/1 と採点します。得点とは別に、第1問で扱った項目（出題済み 1/3）と、残りの2項目（未出題 2/3）を示してください。誤答も出題済みですが、習得したとはみなしません。未回答、スキップ、無効な問題は採点にも出題実績にも含めません。情報不足や曖昧な問題は、誤答とせず明示してください。
 ```
 
-**2. 設計図を確認してから開始します。** 最初の返答で版と 3 項目を確認し、それぞれの出典をたどってください。この段階ではまだ出題されません。ずれがあれば修正を依頼し、確認できたら次の文を送ります。
+**2. 一覧を確認してから始めます。** 3項目と根拠の行がそろっていれば、次の文を送ります。
 
 ```text
-今示された設計図を確認しました。第 1 サイクルを開始してください。
+この一覧を確認しました。デモを開始してください。
 ```
 
-**3. 自分で答えて、どの項目がテスト済みか確認します。** 1 問目が未回答なら、テスト済みは **0/3** です。自分で選んだ選択肢を返してください。有効な回答として採点されると、1 項目が「第 1 サイクル・第 1 問」にひも付き、残り 2 項目は未出題のままです。たとえば貸出期間だけを問われたら、S1 はテスト済みで、S2 と S3 は未出題です。この例で誤答した場合も S1 には回答の記録が残り、得点は **0/1** です。
-
-**引き継ぎも試すには。** 手順 3 で答える前に「未回答の問題を含め、このサイクルを新しいチャットに引き継げる完全な引き継ぎ文を出してください」と頼みます。その全文を新しいチャットに貼り付け、3 項目の原文、設計図、サイクルを確認します。問題番号、問題文、選択肢が元のまま表示され、正解が伏せられた状態で、自分の選択肢を返してください。採点後に補習を希望し、引き継ぎ文に規則の不足が示された場合は、[補習の指示](../docs/PROJECT_INSTRUCTIONS.md#針對性補強)も貼り付けてください。
+**3. 答えて結果を確認します。** 第1問が貸出期間だけを聞いた場合、正誤にかかわらず **出題済み：S1（1/3）、未出題：S2、S3（2/3）** です。得点は別に表示されます。確認前に出題されたり、先に正解が明かされたり、未出題の項目まで数えられたりした場合は、正しい段階に戻すよう指示してください。
