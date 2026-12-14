@@ -54,6 +54,25 @@ class DocumentChecks(unittest.TestCase):
                         self.assertIn(f']({other})', text)
                 self.assertIn('](docs/PROJECT_INSTRUCTIONS.md)', text)
 
+    def test_first_try_has_self_contained_prompts(self):
+        text = (ROOT / 'examples/first-try.md').read_text(encoding='utf-8')
+        locales = re.split(r'^## (繁體中文|English|日本語)\n', text, flags=re.M)
+        self.assertEqual(locales[1::2], ['繁體中文', 'English', '日本語'])
+        triggers = {'繁體中文': '開始試玩', 'English': 'Start the demo', '日本語': 'デモを開始'}
+        for name, section in zip(locales[1::2], locales[2::2]):
+            with self.subTest(locale=name):
+                blocks = re.findall(r'\x60{3}text\n(.*?)\n\x60{3}', section, re.S)
+                self.assertEqual(len(blocks), 2)
+                prompt, confirmation = blocks
+                self.assertEqual(re.findall(r'^S([123])\s', prompt, re.M), ['1', '2', '3'])
+                self.assertNotRegex(prompt, r'https?://|(?:PROJECT_INSTRUCTIONS|README)\.md')
+                self.assertIn('0/3', prompt)
+                self.assertIn('1/3', prompt)
+                self.assertIn('2/3', prompt)
+                self.assertIn(triggers[name], prompt)
+                self.assertIn(triggers[name], confirmation)
+                self.assertNotRegex(confirmation, r'S[123]')
+
     def test_mode_projection(self):
         # Ensures the extractable general-learning bundle does not silently
         # require unselected exam configuration. Semantic fidelity needs review.

@@ -8,7 +8,7 @@ A conversation-based framework for learning any subject. The aim is to apply wha
 
 **Three borrowing rules, one question. Which two rules are still untested?**
 
-[Try the one-question tool library demo](examples/first-try.md#english). Paste the full project instructions and the sample into a new chat. Check the blueprint, then tell the assistant to start. After you answer, compare the list of untested rules with the original three.
+[Copy one block, try one question](examples/first-try.md#english). Paste the standalone example into a new chat, check the blueprint, and then start. One valid answer should show **1/3 tested, 2/3 untested**, separate from your score. No file to download; use the full setup below to study your own material.
 
 ## Quick start
 
