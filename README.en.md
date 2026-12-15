@@ -6,7 +6,9 @@ A conversation-based framework for learning any subject. The aim is to apply wha
 
 **v0.2.0 · [MIT License](LICENSE) · [Release history](https://github.com/focaxisdev/adaptive-learning/releases)**
 
-**Three borrowing rules, one question. Which two rules are still untested?**
+## You got it right. What didn’t the quiz cover?
+
+![One correct answer. The quiz tested one of three rules and left two untested.](./docs/assets/adaptive-learning-hero.svg)
 
 [Copy one block, try one question](examples/first-try.md#english). Paste the standalone example into a new chat, check the blueprint, and then start. One valid answer should show **1/3 tested, 2/3 untested**, separate from your score. No file to download; use the full setup below to study your own material.
 
