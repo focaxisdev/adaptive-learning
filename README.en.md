@@ -6,9 +6,13 @@ A conversation-based framework for learning any subject. The aim is to apply wha
 
 **v0.2.0 · [MIT License](LICENSE) · [Release history](https://github.com/focaxisdev/adaptive-learning/releases)**
 
-## You got it right. What didn’t the quiz cover?
+## Learn on separate tracks: concepts, practice, and mock exams
 
-![One correct answer. The quiz tested one of three rules and left two untested.](./docs/assets/adaptive-learning-hero.svg)
+![Example AI learning tracks: concepts, Python practice, and mock exams, each with its own next step.](./docs/assets/adaptive-learning-hero.svg)
+
+Take learning AI as an example. Study how models work on the concepts track, write your own code on the Python track, or check coverage on the mock-exam track. Pick the track that fits your goal. If you start a new chat, carry over that track’s progress and next step.
+
+### Try the mock-exam track
 
 [Copy one block, try one question](examples/first-try.md#english). Paste the standalone example into a new chat, check the blueprint, and then start. One valid answer should show **1/3 tested, 2/3 untested**, separate from your score. No file to download; use the full setup below to study your own material.
 
