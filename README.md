@@ -6,7 +6,9 @@
 
 **v0.2.0 · [MIT License](LICENSE) · [發行紀錄](https://github.com/focaxisdev/adaptive-learning/releases)**
 
-**三條借用規則，只考一題。哪兩條還沒考到？**
+## 這題答對了。還有多少根本沒考到？
+
+![一題答對，但知識藍圖的三條借用規則只測了一條：已測 1/3，未測 2/3。](./docs/assets/adaptive-learning-hero.svg)
 
 [複製一段，試做一題](examples/first-try.md#繁體中文)。把自足範例貼入新 Chat，確認知識藍圖後再開考。有效作答後，應看到 **已測 1/3，未測 2/3**，得分另外列。試玩不必下載檔案；要用自己的教材，請依下方完整流程。
 
