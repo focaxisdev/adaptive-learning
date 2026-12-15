@@ -8,7 +8,7 @@
 
 ## 多軸學習：觀念、實作、模考，各走各的進度
 
-![多軸學習示意：觀念、Python 實作、模擬考，各有自己的下一步。](./docs/assets/adaptive-learning-hero.svg)
+![多軸學習示意：觀念、Python 實作、模擬考，各有自己的下一步。](./docs/assets/adaptive-learning-tracks.png)
 
 以學 AI 為例：想弄懂模型背後的原理，就走觀念軸；想把想法寫成程式，就走 Python 實作軸；想知道哪些範圍還沒考過，就走模考軸。依目標選軸，換對話時帶走該軸的進度與下一步。
 
