@@ -6,9 +6,13 @@
 
 **v0.2.0 · [MIT License](LICENSE) · [發行紀錄](https://github.com/focaxisdev/adaptive-learning/releases)**
 
-## 這題答對了。還有多少根本沒考到？
+## 多軸學習：觀念、實作、模考，各走各的進度
 
-![一題答對，但知識藍圖的三條借用規則只測了一條：已測 1/3，未測 2/3。](./docs/assets/adaptive-learning-hero.svg)
+![多軸學習示意：觀念、Python 實作、模擬考，各有自己的下一步。](./docs/assets/adaptive-learning-hero.svg)
+
+以學 AI 為例：想弄懂模型背後的原理，就走觀念軸；想把想法寫成程式，就走 Python 實作軸；想知道哪些範圍還沒考過，就走模考軸。依目標選軸，換對話時帶走該軸的進度與下一步。
+
+### 先試試模考軸
 
 [複製一段，試做一題](examples/first-try.md#繁體中文)。把自足範例貼入新 Chat，確認知識藍圖後再開考。有效作答後，應看到 **已測 1/3，未測 2/3**，得分另外列。試玩不必下載檔案；要用自己的教材，請依下方完整流程。
 
